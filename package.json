@@ -1,0 +1,18 @@
+{
+  "name": "redirect-to-google",
+  "version": "1.0.0",
+  "description": "Forward proxy that redirects all requests to website",
+  "main": "api/redirect.js",
+  "scripts": {
+    "dev": "node -e \"require('./api/redirect.js')\" --port 3000",
+    "start": "node api/redirect.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "http-proxy-middleware": "^2.0.6"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": "18.x"
+  }
+}
