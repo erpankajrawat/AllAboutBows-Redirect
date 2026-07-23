@@ -3,7 +3,7 @@ const { createProxyMiddleware } = require('http-proxy-middleware');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
-const TARGET_URL = process.env.TARGET_URL || 'https://all-about-bows-dev-fire-411728892495.us-west1.run.app';
+const TARGET_URL = process.env.TARGET_URL || 'https://all-about-bows-dev-411728892495.us-west1.run.app/';
 
 // Forward proxy middleware - keeps the original URL but proxies the request
 app.use(
